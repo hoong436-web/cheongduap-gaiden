@@ -1,5 +1,5 @@
 {
-  "revision": 1797165743319,
+  "revision": 1797165747195,
   "missions": [
     {
       "number": "001",
@@ -13,7 +13,7 @@
       "end_date": "2026-12-15",
       "id": "fe5d2847-771d-4489-8ec8-945c2a573fff",
       "status": "published",
-      "updated_at": "2026-12-13T12:42:23.319Z"
+      "updated_at": "2026-12-13T12:42:27.195Z"
     }
   ]
 }
